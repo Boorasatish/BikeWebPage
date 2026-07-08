@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BikeX - Premium Bikes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+        <div class="logo">BikeX</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#bikes">Bikes</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <button id="theme-btn">🌙</button>
+    </nav>
+
+    <!-- Hero -->
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Ride Beyond Limits</h1>
+            <p>Premium Sports Bikes For Real Riders</p>
+            <a href="#bikes" class="btn">Explore Bikes</a>
+        </div>
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-section">
+        <h2>Find Your Dream Bike</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Bike..."
+        >
+    </section>
+
+    <!-- Bikes -->
+
+    <section id="bikes" class="bike-container">
+
+        <div class="bike-card" data-name="yamaha">
+            <button class="wishlist">🤍</button>
+
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=800" alt="">
+
+            <div class="bike-info">
+                <h3>Yamaha R15</h3>
+                <p>155cc Performance Engine</p>
+                <span>₹1.85 Lakh</span>
+
+                <button class="details-btn"
+                   class="details-btn"
+                    data-name="Yamaha R15"
+                    data-engine="155cc Liquid Cooled"
+                    data-mileage="45 kmpl"
+                    data-price="₹1.85 Lakh">
+                     View Details
+                
+                >
+      
+                                
+                </button>
+            </div>
+        </div>
+
+        <div class="bike-card" data-name="ktm">
+            <button class="wishlist">🤍</button>
+
+            <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=800" alt="">
+
+            <div class="bike-info">
+                <h3>KTM RC 390</h3>
+                <p>373cc Racing Machine</p>
+                <span>₹3.20 Lakh</span>
+
+                <button class="details-btn">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+        <div class="bike-card" data-name="ninja">
+            <button class="wishlist">🤍</button>
+
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800" alt="">
+
+            <div class="bike-info">
+                <h3>Kawasaki Ninja</h3>
+                <p>649cc Twin Cylinder</p>
+                <span>₹7.16 Lakh</span>
+
+                <button class="details-btn">
+                    View Details
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Popup -->
+
+    <div class="popup" id="popup">
+        <div class="popup-content">
+
+            <span class="close">&times;</span>
+
+            <h2>Bike Details</h2>
+
+            <p>
+                Engine: Powerful Racing Engine
+            </p>
+
+            <p>
+                Mileage: 40 kmpl
+            </p>
+
+            <p>
+                Top Speed: 160 km/h
+            </p>
+
+        </div>
+    </div>
+
+    <!-- Gallery -->
+
+    <section id="gallery">
+
+        <h2 class="section-title">
+            Bike Gallery
+        </h2>
+
+        <div class="gallery">
+
+            <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=800">
+
+            <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=800">
+
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800">
+
+            <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800">
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Email"
+                required
+            >
+
+            <textarea
+                rows="5"
+                placeholder="Message">
+            </textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 BikeX Showroom</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
